@@ -1,0 +1,19 @@
+<h2>Edit Student</h2>
+
+<form [formGroup]="studentForm" (ngSubmit)="update()">
+
+<input type="text" formControlName="name">
+
+<br><br>
+
+<input type="email" formControlName="email">
+
+<br><br>
+
+<input type="text" formControlName="course">
+
+<br><br>
+
+<button type="submit">Update Student</button>
+
+</form>
